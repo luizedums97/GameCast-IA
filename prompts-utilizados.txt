@@ -1,0 +1,13 @@
+Prompt principal (voz do apresentador):
+"Gere uma narração em tom descontraído e entusiasmado para um podcast sobre games. 
+O episódio tem cerca de 5 minutos e deve cobrir:
+1. Introdução: apresentar o podcast e o tema.
+2. Bloco 1: novas tecnologias nos games (VR, ray tracing, mundos abertos).
+3. Bloco 2: tendências de mercado (esports, games mobile, streaming).
+4. Bloco 3: impacto da inteligência artificial nos jogos.
+5. Encerramento: despedida e convite para seguir o podcast.
+Tom amigável, animado e próximo do ouvinte. Velocidade normal de fala."
+
+Prompt para música de fundo (opcional):
+"Crie uma música de fundo leve, inspiradora e tecnológica para podcast de games. 
+Não deve atrapalhar a fala do narrador, apenas complementar a experiência auditiva."

@@ -1,0 +1,5 @@
+- ElevenLabs: https://elevenlabs.io/
+- Play.ht: https://play.ht/
+- Azure Voice Studio: https://azure.microsoft.com/pt-br/services/cognitive-services/text-to-speech/
+- Figma (para capa do podcast): https://www.figma.com/
+- Repositório base do expert: https://github.com/felipeAguiarCode/prompts-for-podcast-generate-by-ia
